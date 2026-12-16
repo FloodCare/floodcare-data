@@ -142,7 +142,7 @@
     ],
     "status": "success",
     "sumber": "BMKG",
-    "timestamp_request": "2026-12-17 06:36:57"
+    "timestamp_request": "2026-12-17 06:46:57"
   },
   "cuaca_bmkg": {
     "arah_angin": "SE",
@@ -160,7 +160,7 @@
     "kecamatan": "Simpang Empat",
     "provinsi": "Sumatera Utara"
   },
-  "rekomendasi": "Status AMAN. Tinggi air 67 cm normal, cuaca cerah. Tidak ada indikasi banjir.",
+  "rekomendasi": "Perlu cek sensor. JSN membaca 182 cm namun sensor level 'SEDANG' dan cuaca cerah. Besar kemungkinan sensor JSN terhalang (sarang/daun/benda). Mohon periksa fisik sensor.",
   "sensor": {
     "gpio": {
       "jsn_echo": 19,
@@ -170,89 +170,89 @@
       "water_low": 17,
       "water_mid": 27
     },
-    "jsn_distance_cm": 277.86,
+    "jsn_distance_cm": 163.03,
     "jsn_keterangan": "JSN terbaca.",
     "jsn_status": "success",
-    "jsn_tinggi_air_cm": 67.14,
-    "keterangan": "Air mencapai level tinggi. Sirine diaktifkan.",
-    "laju_cm_per_menit": 5.35,
+    "jsn_tinggi_air_cm": 181.97,
+    "keterangan": "Air terdeteksi pada level sedang. Lakukan pemantauan.",
+    "laju_cm_per_menit": 29.83,
     "laju_sumber": "jsn",
-    "level_air": "TINGGI",
+    "level_air": "SEDANG",
     "relay_sirine": "OFF",
-    "status_banjir": "bahaya",
-    "status_laju": "naik_cepat",
-    "timestamp": "2026-12-17 06:43:31",
-    "tinggi_air_cm": 138,
+    "status_banjir": "waspada",
+    "status_laju": "naik_sangat_cepat",
+    "timestamp": "2026-12-17 06:48:32",
+    "tinggi_air_cm": 100.5,
     "valid": true,
     "water_level": {
       "rendah": 1,
       "sedang": 1,
-      "tinggi": 1
+      "tinggi": 0
     }
   },
   "status": "success",
-  "status_banjir": "aman",
-  "timestamp": "2026-12-17 06:43:31",
-  "updated_at": "2026-12-17 06:43:37",
+  "status_banjir": "cek_sensor",
+  "timestamp": "2026-12-17 06:48:32",
+  "updated_at": "2026-12-17 06:48:37",
   "riwayat": [
     {
-      "waktu": "2026-12-17 06:41:17",
-      "tinggi_air_cm": 40.08,
+      "waktu": "2026-12-17 06:46:28",
+      "tinggi_air_cm": 40.03,
       "status": "aman"
     },
     {
-      "waktu": "2026-12-17 06:41:29",
-      "tinggi_air_cm": 96.15,
+      "waktu": "2026-12-17 06:46:39",
+      "tinggi_air_cm": 81.92,
       "status": "aman"
     },
     {
-      "waktu": "2026-12-17 06:41:41",
-      "tinggi_air_cm": 39.62,
+      "waktu": "2026-12-17 06:46:51",
+      "tinggi_air_cm": 40.39,
       "status": "aman"
     },
     {
-      "waktu": "2026-12-17 06:41:53",
-      "tinggi_air_cm": 37.61,
+      "waktu": "2026-12-17 06:47:02",
+      "tinggi_air_cm": 39.6,
       "status": "aman"
     },
     {
-      "waktu": "2026-12-17 06:42:05",
-      "tinggi_air_cm": 226.65,
-      "status": "cek_sensor"
-    },
-    {
-      "waktu": "2026-12-17 06:42:17",
-      "tinggi_air_cm": 17.58,
+      "waktu": "2026-12-17 06:47:14",
+      "tinggi_air_cm": 40.47,
       "status": "aman"
     },
     {
-      "waktu": "2026-12-17 06:42:29",
-      "tinggi_air_cm": 35.21,
+      "waktu": "2026-12-17 06:47:25",
+      "tinggi_air_cm": 41.34,
       "status": "aman"
     },
     {
-      "waktu": "2026-12-17 06:42:41",
-      "tinggi_air_cm": 54.26,
+      "waktu": "2026-12-17 06:47:37",
+      "tinggi_air_cm": 31.55,
       "status": "aman"
     },
     {
-      "waktu": "2026-12-17 06:42:53",
-      "tinggi_air_cm": 180.46,
-      "status": "cek_sensor"
-    },
-    {
-      "waktu": "2026-12-17 06:43:05",
-      "tinggi_air_cm": 57.77,
+      "waktu": "2026-12-17 06:47:49",
+      "tinggi_air_cm": 35.29,
       "status": "aman"
     },
     {
-      "waktu": "2026-12-17 06:43:17",
-      "tinggi_air_cm": 0.0,
+      "waktu": "2026-12-17 06:48:01",
+      "tinggi_air_cm": 35.29,
       "status": "aman"
     },
     {
-      "waktu": "2026-12-17 06:43:29",
-      "tinggi_air_cm": 40.85,
+      "waktu": "2026-12-17 06:48:13",
+      "tinggi_air_cm": 40.51,
+      "status": "aman"
+    },
+    {
+      "waktu": "2026-12-17 06:48:25",
+      "tinggi_air_cm": 40.49,
+      "status": "aman"
+    },
+    {
+      "waktu": "2026-12-17 06:48:37",
+      "tinggi_air_cm": 41.77,
       "status": "aman"
     }
   ]
