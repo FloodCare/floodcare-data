@@ -160,7 +160,7 @@
     "kecamatan": "Simpang Empat",
     "provinsi": "Sumatera Utara"
   },
-  "rekomendasi": "Status AMAN. Tinggi air 93 cm normal, cuaca cerah. Tidak ada indikasi banjir.",
+  "rekomendasi": "Status AMAN. Tinggi air 41 cm normal, cuaca cerah. Tidak ada indikasi banjir.",
   "sensor": {
     "gpio": {
       "jsn_echo": 19,
@@ -170,89 +170,89 @@
       "water_low": 17,
       "water_mid": 27
     },
-    "jsn_distance_cm": 251.52,
+    "jsn_distance_cm": 304.41,
     "jsn_keterangan": "JSN terbaca.",
     "jsn_status": "success",
-    "jsn_tinggi_air_cm": 93.48,
-    "keterangan": "Air terdeteksi pada level sedang. Lakukan pemantauan.",
-    "laju_cm_per_menit": 9.17,
+    "jsn_tinggi_air_cm": 40.59,
+    "keterangan": "Kombinasi sensor tidak valid. Cek posisi sensor atau wiring. | Status ditentukan JSN (median 40.6 cm)",
+    "laju_cm_per_menit": -5.02,
     "laju_sumber": "jsn",
-    "level_air": "SEDANG",
+    "level_air": "ERROR",
     "relay_sirine": "OFF",
-    "status_banjir": "waspada",
-    "status_laju": "naik_sangat_cepat",
-    "timestamp": "2026-12-17 06:59:00",
-    "tinggi_air_cm": 100.5,
+    "status_banjir": "aman",
+    "status_laju": "turun",
+    "timestamp": "2026-12-17 07:04:11",
+    "tinggi_air_cm": 0,
     "valid": true,
     "water_level": {
-      "rendah": 1,
+      "rendah": 0,
       "sedang": 1,
       "tinggi": 0
     }
   },
   "status": "success",
   "status_banjir": "aman",
-  "timestamp": "2026-12-17 06:59:00",
-  "updated_at": "2026-12-17 06:59:07",
+  "timestamp": "2026-12-17 07:04:11",
+  "updated_at": "2026-12-17 07:04:19",
   "riwayat": [
     {
-      "waktu": "2026-12-17 06:56:46",
-      "tinggi_air_cm": 182.52,
-      "status": "cek_sensor"
-    },
-    {
-      "waktu": "2026-12-17 06:56:59",
-      "tinggi_air_cm": 181.91,
-      "status": "cek_sensor"
-    },
-    {
-      "waktu": "2026-12-17 06:57:10",
-      "tinggi_air_cm": 181.02,
-      "status": "cek_sensor"
-    },
-    {
-      "waktu": "2026-12-17 06:57:22",
-      "tinggi_air_cm": 182.23,
-      "status": "cek_sensor"
-    },
-    {
-      "waktu": "2026-12-17 06:57:34",
-      "tinggi_air_cm": 41.39,
+      "waktu": "2026-12-17 07:02:08",
+      "tinggi_air_cm": 56.44,
       "status": "aman"
     },
     {
-      "waktu": "2026-12-17 06:57:46",
-      "tinggi_air_cm": 36.1,
+      "waktu": "2026-12-17 07:02:20",
+      "tinggi_air_cm": 42.27,
       "status": "aman"
     },
     {
-      "waktu": "2026-12-17 06:57:58",
-      "tinggi_air_cm": 181.68,
+      "waktu": "2026-12-17 07:02:32",
+      "tinggi_air_cm": 18.18,
+      "status": "aman"
+    },
+    {
+      "waktu": "2026-12-17 07:02:44",
+      "tinggi_air_cm": 188.94,
       "status": "cek_sensor"
     },
     {
-      "waktu": "2026-12-17 06:58:10",
-      "tinggi_air_cm": 181.54,
+      "waktu": "2026-12-17 07:02:55",
+      "tinggi_air_cm": 75.51,
+      "status": "aman"
+    },
+    {
+      "waktu": "2026-12-17 07:03:07",
+      "tinggi_air_cm": 88.53,
+      "status": "aman"
+    },
+    {
+      "waktu": "2026-12-17 07:03:19",
+      "tinggi_air_cm": 182.32,
       "status": "cek_sensor"
     },
     {
-      "waktu": "2026-12-17 06:58:22",
-      "tinggi_air_cm": 40.49,
+      "waktu": "2026-12-17 07:03:31",
+      "tinggi_air_cm": 182.05,
+      "status": "cek_sensor"
+    },
+    {
+      "waktu": "2026-12-17 07:03:43",
+      "tinggi_air_cm": 22.75,
       "status": "aman"
     },
     {
-      "waktu": "2026-12-17 06:58:34",
-      "tinggi_air_cm": 40.11,
+      "waktu": "2026-12-17 07:03:55",
+      "tinggi_air_cm": 40.62,
       "status": "aman"
     },
     {
-      "waktu": "2026-12-17 06:58:45",
-      "tinggi_air_cm": 39.63,
+      "waktu": "2026-12-17 07:04:07",
+      "tinggi_air_cm": 83.12,
       "status": "aman"
     },
     {
-      "waktu": "2026-12-17 06:58:57",
-      "tinggi_air_cm": 40.35,
+      "waktu": "2026-12-17 07:04:19",
+      "tinggi_air_cm": 76.89,
       "status": "aman"
     }
   ]
